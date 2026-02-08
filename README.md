@@ -1,7 +1,8 @@
 Project Overview
 
-This project presents a Business Intelligence dashboard developed in Microsoft Power BI that analyzes the financial performance of Endava PLC across multiple fiscal years.
+This project presents a Business Intelligence dashboard developed in Microsoft Power BI that analyzes the financial performance of Endava across multiple fiscal years.
 
+![img](images/Capture.PNG)
 The goal of the report is to transform raw financial data into meaningful insights and interactive visualizations that support business decision-making.
 The dashboard focuses on revenue evolution, profitability trends, and key performance indicators (KPIs) relevant to a technology consulting company.
 
